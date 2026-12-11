@@ -1,354 +1,303 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Galería de cirios personalizados hechos a mano por Teresa Calvo. Filtra por bautizo, Virgen y otros diseños.">
-  <title>Galería | Tus Cirios</title>
-
-<!-- Vista previa al compartir el enlace (WhatsApp, Facebook, etc.) -->
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://ciriostc.github.io/Web-Cirios/">
-<meta property="og:title" content="Tus Cirios | Cirios personalizados">
-<meta property="og:description" content="Cirios personalizados y hechos a mano por Teresa Calvo para bautizos, recuerdos y ocasiones especiales.">
-<meta property="og:image" content="https://ciriostc.github.io/Web-Cirios/images/compartir.jpeg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Tus Cirios | Cirios personalizados">
-<meta name="twitter:description" content="Cirios personalizados y hechos a mano por Teresa Calvo para bautizos, recuerdos y ocasiones especiales.">
-<meta name="twitter:image" content="https://ciriostc.github.io/Web-Cirios/images/compartir.jpeg">
-  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería · Tus Cirios</title>
+  <meta name="description" content="Galería de cirios pintados a mano por Teresa Calvo: vírgenes, iconos, retratos realistas, cirios pascuales y otros diseños.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://estebancalvobayarri.github.io/Web-Cirios/">
+  <meta property="og:title" content="Tus Cirios | Cirios pintados a mano">
+  <meta property="og:description" content="Cirios personalizados pintados a mano por Teresa Calvo para bautizos, recuerdos y ocasiones especiales.">
+  <meta property="og:image" content="https://estebancalvobayarri.github.io/Web-Cirios/images/compartir.jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tus Cirios | Cirios pintados a mano">
+  <meta name="twitter:description" content="Cirios personalizados pintados a mano por Teresa Calvo para bautizos, recuerdos y ocasiones especiales.">
+  <meta name="twitter:image" content="https://estebancalvobayarri.github.io/Web-Cirios/images/compartir.jpeg">
+  <link rel="icon" type="image/svg+xml" href="assets/simbolo-negro.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-  href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0"
-  rel="stylesheet"
->
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300..600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <nav class="nav wrap" aria-label="Navegación principal">
-      <a class="brand" href="index.html" aria-label="Ir al inicio de Tus Cirios">
-        <img
-          class="brand-logo"
-          src="images/logo negro.png"
-          alt="Tus Cirios"
-        >
+
+  <header class="header">
+    <div class="header__inner wrap">
+      <a class="header__brand" href="index.html" aria-label="Tus Cirios, ir al inicio">
+        <img src="assets/simbolo-negro.svg" alt="Tus Cirios" width="76" height="45">
       </a>
-      <div class="nav-links">
-        <a href="index.html#coleccion">Colección</a>
-        <a href="galeria.html">Galería</a>
-        <a href="index.html#encargo">Tu encargo</a>
-        <a class="nav-cta" href="index.html#contacto">Contactar</a>
-      </div>
-    </nav>
+      <button class="header__toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
+      <nav class="header__nav" id="menu" aria-label="Principal">
+        <a href="galeria.html" aria-current="page">Galería</a>
+        <a href="index.html#precios">Precios</a>
+        <a href="index.html#encargo">Cómo encargar</a>
+        <a href="index.html#contacto">Contacto</a>
+        <a class="btn btn--small" href="https://wa.me/34644713253" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </div>
   </header>
-
   <main>
-    <section class="gallery section" id="galeria" aria-labelledby="galeria-title">
-      <div class="wrap">
-        <div class="section-head gallery-head">
-          <div>
-            <p class="eyebrow">Trabajos realizados</p>
-            <h2 id="galeria-title">Algunos cirios que ya tienen historia.</h2>
-          </div>
 
-          <p>
-            Una muestra de creaciones realizadas por Teresa. Cada nuevo cirio
-            se elabora de forma única.
-          </p>
+    <section class="section wrap gallery">
+      <div class="section__head section__head--row">
+        <div>
+          <p class="eyebrow">Galería</p>
+          <h1 class="gallery__title">Cirios que ya tienen historia.</h1>
         </div>
+        <p class="gallery__intro">Una muestra de trabajos de Teresa. Cada cirio nuevo se pinta a mano y es único.</p>
+      </div>
 
-        <div class="gallery-filters" role="group" aria-label="Filtrar galería por categoría">
-          <button type="button" class="filter-btn is-active" data-filter="todos">Todos</button>
-          <button type="button" class="filter-btn" data-filter="virgen">Virgen</button>
-          <button type="button" class="filter-btn" data-filter="realistas">Realistas</button>
-          <button type="button" class="filter-btn" data-filter="iconos">Iconos</button>
-          <button type="button" class="filter-btn" data-filter="pascuales">Pascuales</button>
-          <button type="button" class="filter-btn" data-filter="otros">Otros diseños</button>
+      <div class="filters" role="group" aria-label="Filtrar por tipo de cirio">
+          <button type="button" class="filter is-active" data-filter="todos" aria-pressed="true">Todos <span>32</span></button>
+          <button type="button" class="filter" data-filter="virgen" aria-pressed="false">Vírgenes <span>8</span></button>
+          <button type="button" class="filter" data-filter="realistas" aria-pressed="false">Realistas <span>8</span></button>
+          <button type="button" class="filter" data-filter="iconos" aria-pressed="false">Iconos <span>7</span></button>
+          <button type="button" class="filter" data-filter="pascuales" aria-pressed="false">Pascuales <span>6</span></button>
+          <button type="button" class="filter" data-filter="otros" aria-pressed="false">Otros diseños <span>8</span></button>
+      </div>
+
+      <div class="works">
+        <figure class="work" data-tags="virgen">
+          <button class="work__open" type="button" aria-label="Ampliar: Virgen">
+            <img src="images/virgen%206.jpg" alt="Cirio pintado a mano · Virgen" loading="lazy">
+          </button>
+          <figcaption>Virgen</figcaption>
+        </figure>
+        <figure class="work" data-tags="otros">
+          <button class="work__open" type="button" aria-label="Ampliar: Otros diseños">
+            <img src="images/otros26.jpg" alt="Cirio pintado a mano · Otros diseños" loading="lazy">
+          </button>
+          <figcaption>Otros diseños</figcaption>
+        </figure>
+        <figure class="work" data-tags="pascuales">
+          <button class="work__open" type="button" aria-label="Ampliar: Pascuales">
+            <img src="images/pascual%209.jpg" alt="Cirio pintado a mano · Pascuales" loading="lazy">
+          </button>
+          <figcaption>Pascuales</figcaption>
+        </figure>
+        <figure class="work" data-tags="virgen">
+          <button class="work__open" type="button" aria-label="Ampliar: Virgen">
+            <img src="images/virgen%20iesu.jpg" alt="Cirio pintado a mano · Virgen" loading="lazy">
+          </button>
+          <figcaption>Virgen</figcaption>
+        </figure>
+        <figure class="work" data-tags="pascuales">
+          <button class="work__open" type="button" aria-label="Ampliar: Pascuales">
+            <img src="images/pascual%201.jpg" alt="Cirio pintado a mano · Pascuales" loading="lazy">
+          </button>
+          <figcaption>Pascuales</figcaption>
+        </figure>
+        <figure class="work" data-tags="otros">
+          <button class="work__open" type="button" aria-label="Ampliar: Otros diseños">
+            <img src="images/Otras%203.jpg" alt="Cirio pintado a mano · Otros diseños" loading="lazy">
+          </button>
+          <figcaption>Otros diseños</figcaption>
+        </figure>
+        <figure class="work" data-tags="otros">
+          <button class="work__open" type="button" aria-label="Ampliar: Otros diseños">
+            <img src="images/virgen%20icono.jpg" alt="Cirio pintado a mano · Otros diseños" loading="lazy">
+          </button>
+          <figcaption>Otros diseños</figcaption>
+        </figure>
+        <figure class="work" data-tags="otros">
+          <button class="work__open" type="button" aria-label="Ampliar: Otros diseños">
+            <img src="images/bautizo%201.jpg" alt="Cirio pintado a mano · Otros diseños" loading="lazy">
+          </button>
+          <figcaption>Otros diseños</figcaption>
+        </figure>
+        <figure class="work" data-tags="realistas">
+          <button class="work__open" type="button" aria-label="Ampliar: Realistas">
+            <img src="images/Otras%204.jpg" alt="Cirio pintado a mano · Realistas" loading="lazy">
+          </button>
+          <figcaption>Realistas</figcaption>
+        </figure>
+        <figure class="work" data-tags="virgen realistas">
+          <button class="work__open" type="button" aria-label="Ampliar: Virgen">
+            <img src="images/virgen%20realista.jpg" alt="Cirio pintado a mano · Virgen" loading="lazy">
+          </button>
+          <figcaption>Virgen</figcaption>
+        </figure>
+        <figure class="work" data-tags="iconos">
+          <button class="work__open" type="button" aria-label="Ampliar: Iconos">
+            <img src="images/icono%20san%20juan.jpg" alt="Cirio pintado a mano · Iconos" loading="lazy">
+          </button>
+          <figcaption>Iconos</figcaption>
+        </figure>
+        <figure class="work" data-tags="iconos">
+          <button class="work__open" type="button" aria-label="Ampliar: Iconos">
+            <img src="images/icono10.jpg" alt="Cirio pintado a mano · Iconos" loading="lazy">
+          </button>
+          <figcaption>Iconos</figcaption>
+        </figure>
+        <figure class="work" data-tags="iconos">
+          <button class="work__open" type="button" aria-label="Ampliar: Iconos">
+            <img src="images/icono12.jpg" alt="Cirio pintado a mano · Iconos" loading="lazy">
+          </button>
+          <figcaption>Iconos</figcaption>
+        </figure>
+        <figure class="work" data-tags="otros">
+          <button class="work__open" type="button" aria-label="Ampliar: Otros diseños">
+            <img src="images/otro28.jpg" alt="Cirio pintado a mano · Otros diseños" loading="lazy">
+          </button>
+          <figcaption>Otros diseños</figcaption>
+        </figure>
+        <figure class="work" data-tags="realistas">
+          <button class="work__open" type="button" aria-label="Ampliar: Realistas">
+            <img src="images/realista%20Leon.jpg" alt="Cirio pintado a mano · Realistas" loading="lazy">
+          </button>
+          <figcaption>Realistas</figcaption>
+        </figure>
+        <figure class="work" data-tags="iconos">
+          <button class="work__open" type="button" aria-label="Ampliar: Iconos">
+            <img src="images/Otras%201.jpg" alt="Cirio pintado a mano · Iconos" loading="lazy">
+          </button>
+          <figcaption>Iconos</figcaption>
+        </figure>
+        <figure class="work" data-tags="virgen">
+          <button class="work__open" type="button" aria-label="Ampliar: Virgen">
+            <img src="images/virgen%20carmen.jpg" alt="Cirio pintado a mano · Virgen" loading="lazy">
+          </button>
+          <figcaption>Virgen</figcaption>
+        </figure>
+        <figure class="work" data-tags="pascuales">
+          <button class="work__open" type="button" aria-label="Ampliar: Pascuales">
+            <img src="images/pascual%2010.jpg" alt="Cirio pintado a mano · Pascuales" loading="lazy">
+          </button>
+          <figcaption>Pascuales</figcaption>
+        </figure>
+        <figure class="work" data-tags="iconos">
+          <button class="work__open" type="button" aria-label="Ampliar: Iconos">
+            <img src="images/icono14.jpg" alt="Cirio pintado a mano · Iconos" loading="lazy">
+          </button>
+          <figcaption>Iconos</figcaption>
+        </figure>
+        <figure class="work" data-tags="realistas">
+          <button class="work__open" type="button" aria-label="Ampliar: Realistas">
+            <img src="images/realista%206.jpg" alt="Cirio pintado a mano · Realistas" loading="lazy">
+          </button>
+          <figcaption>Realistas</figcaption>
+        </figure>
+        <figure class="work" data-tags="realistas">
+          <button class="work__open" type="button" aria-label="Ampliar: Realistas">
+            <img src="images/Otras%205.jpg" alt="Cirio pintado a mano · Realistas" loading="lazy">
+          </button>
+          <figcaption>Realistas</figcaption>
+        </figure>
+        <figure class="work" data-tags="pascuales">
+          <button class="work__open" type="button" aria-label="Ampliar: Pascuales">
+            <img src="images/pascual%208.jpg" alt="Cirio pintado a mano · Pascuales" loading="lazy">
+          </button>
+          <figcaption>Pascuales</figcaption>
+        </figure>
+        <figure class="work" data-tags="otros">
+          <button class="work__open" type="button" aria-label="Ampliar: Otros diseños">
+            <img src="images/otros9.jpg" alt="Cirio pintado a mano · Otros diseños" loading="lazy">
+          </button>
+          <figcaption>Otros diseños</figcaption>
+        </figure>
+        <figure class="work" data-tags="virgen realistas">
+          <button class="work__open" type="button" aria-label="Ampliar: Virgen">
+            <img src="images/virgen%2013.jpg" alt="Cirio pintado a mano · Virgen" loading="lazy">
+          </button>
+          <figcaption>Virgen</figcaption>
+        </figure>
+        <figure class="work" data-tags="realistas">
+          <button class="work__open" type="button" aria-label="Ampliar: Realistas">
+            <img src="images/realista11.jpg" alt="Cirio pintado a mano · Realistas" loading="lazy">
+          </button>
+          <figcaption>Realistas</figcaption>
+        </figure>
+        <figure class="work" data-tags="otros virgen">
+          <button class="work__open" type="button" aria-label="Ampliar: Otros diseños">
+            <img src="images/otros20.jpg" alt="Cirio pintado a mano · Otros diseños" loading="lazy">
+          </button>
+          <figcaption>Otros diseños</figcaption>
+        </figure>
+        <figure class="work" data-tags="otros">
+          <button class="work__open" type="button" aria-label="Ampliar: Otros diseños">
+            <img src="images/otros21.jpg" alt="Cirio pintado a mano · Otros diseños" loading="lazy">
+          </button>
+          <figcaption>Otros diseños</figcaption>
+        </figure>
+        <figure class="work" data-tags="realistas">
+          <button class="work__open" type="button" aria-label="Ampliar: Realistas">
+            <img src="images/realista19.jpg" alt="Cirio pintado a mano · Realistas" loading="lazy">
+          </button>
+          <figcaption>Realistas</figcaption>
+        </figure>
+        <figure class="work" data-tags="pascuales">
+          <button class="work__open" type="button" aria-label="Ampliar: Pascuales">
+            <img src="images/pascual%202.jpg" alt="Cirio pintado a mano · Pascuales" loading="lazy">
+          </button>
+          <figcaption>Pascuales</figcaption>
+        </figure>
+        <figure class="work" data-tags="virgen iconos">
+          <button class="work__open" type="button" aria-label="Ampliar: Virgen">
+            <img src="images/virgen%2012.jpg" alt="Cirio pintado a mano · Virgen" loading="lazy">
+          </button>
+          <figcaption>Virgen</figcaption>
+        </figure>
+        <figure class="work" data-tags="pascuales">
+          <button class="work__open" type="button" aria-label="Ampliar: Pascuales">
+            <img src="images/pascual%203.jpg" alt="Cirio pintado a mano · Pascuales" loading="lazy">
+          </button>
+          <figcaption>Pascuales</figcaption>
+        </figure>
+        <figure class="work" data-tags="virgen iconos">
+          <button class="work__open" type="button" aria-label="Ampliar: Virgen">
+            <img src="images/virgen%2016.jpg" alt="Cirio pintado a mano · Virgen" loading="lazy">
+          </button>
+          <figcaption>Virgen</figcaption>
+        </figure>
+      </div>
+      <p class="gallery__empty" hidden>No hay cirios en esta categoría todavía.</p>
+    </section>
+
+    <section class="section wrap">
+      <div class="cta">
+        <div>
+          <p class="eyebrow">¿Te gusta alguno?</p>
+          <h2>Cuéntame tu idea y lo pintamos para ti.</h2>
         </div>
-
-        <div class="gallery-grid">
-          <figure class="gallery-item" data-tags="virgen">
-            <img
-              src="images/virgen%206.jpg"
-              alt="Cirio personalizado virgen6"
-            >
-            <figcaption class="label">Virgen</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="otros">
-            <img
-              src="images/otros26.jpg"
-              alt="Cirio personalizado otros26"
-            >
-            <figcaption class="label">Otros diseños</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="pascuales">
-            <img
-              src="images/pascual%209.jpg"
-              alt="Cirio personalizado pascual 9"
-            >
-            <figcaption class="label">Pascuales</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="virgen">
-            <img
-              src="images/virgen%20iesu.jpg"
-              alt="Icono de la Virgen iesu personalizado"
-            >
-            <figcaption class="label">Virgen</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="pascuales">
-            <img
-              src="images/pascual%201.jpg"
-              alt="Cirio personalizado, pascuales"
-            >
-            <figcaption class="label">Pascuales</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="otros">
-            <img
-              src="images/Otras%203.jpg"
-              alt="Cirio personalizado otras 3"
-            >
-            <figcaption class="label">Otros diseños</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="otros">
-            <img
-              src="images/virgen%20icono.jpg"
-              alt="Otro ejemplo de cirio personalizado virgen icono"
-            >
-            <figcaption class="label">Otros diseños</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="otros">
-            <img
-              src="images/bautizo%201.jpg"
-              alt="Otro ejemplo de cirio personalizado otro 1"
-            >
-            <figcaption class="label">Otros diseños</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="realistas">
-            <img
-              src="images/Otras%204.jpg"
-              alt="Otro ejemplo de cirio personalizado otras 4 "
-            >
-            <figcaption class="label">Realistas</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="virgen realistas">
-            <img
-              src="images/virgen%20realista.jpg"
-              alt="Otro ejemplo de cirio personalizado virgen realista "
-            >
-            <figcaption class="label">Virgen</figcaption>
-          </figure>
-          
-          <figure class="gallery-item" data-tags="iconos">
-            <img
-              src="images/icono%20san%20juan.jpg"
-              alt="Otro ejemplo de cirio personalizado icono san juan"
-            >
-            <figcaption class="label">Iconos</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="iconos">
-            <img
-              src="images/icono10.jpg"
-              alt="Otro ejemplo de cirio personalizado icono10"
-            >
-            <figcaption class="label">Iconos</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="iconos">
-            <img
-              src="images/icono12.jpg"
-              alt="Otro ejemplo de cirio personalizado icono12"
-            >
-            <figcaption class="label">Iconos</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="otros">
-            <img
-              src="images/otro28.jpg"
-              alt="Otro ejemplo de cirio personalizado otro28"
-            >
-            <figcaption class="label">Otros diseños</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="realistas">
-            <img
-              src="images/realista%20Leon.jpg"
-              alt="Otro ejemplo de cirio personalizado realista Leon"
-            >
-            <figcaption class="label">Realistas</figcaption>
-          </figure>
-          
-          <figure class="gallery-item" data-tags="iconos">
-            <img
-              src="images/Otras%201.jpg"
-              alt="Otro ejemplo de cirio personalizado otras 1"
-            >
-            <figcaption class="label">Iconos</figcaption>
-          </figure>
-          
-          <figure class="gallery-item" data-tags="virgen">
-            <img
-              src="images/virgen%20carmen.jpg"
-              alt="Otro ejemplo de cirio personalizado virgen carmen"
-            >
-            <figcaption class="label">Virgen</figcaption>
-          </figure>
-          
-          <figure class="gallery-item" data-tags="pascuales">
-            <img
-              src="images/pascual%2010.jpg"
-              alt="Otro ejemplo de cirio personalizado pascual 10"
-            >
-            <figcaption class="label">Pascuales</figcaption>
-          </figure>
-          
-          <figure class="gallery-item" data-tags="iconos">
-            <img
-              src="images/icono14.jpg"
-              alt="Otro ejemplo de cirio personalizado icono14"
-            >
-            <figcaption class="label">Iconos</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="realistas">
-            <img
-              src="images/realista%206.jpg"
-              alt="Otro ejemplo de cirio personalizado realista 6"
-            >
-            <figcaption class="label">Realistas</figcaption>
-          </figure>
-          
-          <figure class="gallery-item" data-tags="realistas">
-            <img
-              src="images/Otras%205.jpg"
-              alt="Otro ejemplo de cirio personalizado otras 5"
-            >
-            <figcaption class="label">Realistas</figcaption>
-          </figure>
-          
-          <figure class="gallery-item" data-tags="pascuales">
-            <img
-              src="images/pascual%208.jpg"
-              alt="Otro ejemplo de cirio personalizado pascual 8"
-            >
-            <figcaption class="label">Pascuales</figcaption>
-          </figure>
-          
-          <figure class="gallery-item" data-tags="otros">
-            <img
-              src="images/otros9.jpg"
-              alt="Otro ejemplo de cirio personalizado otros9"
-            >
-            <figcaption class="label">Otros diseños</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="virgen realistas">
-            <img
-              src="images/virgen%2013.jpg"
-              alt="Otro ejemplo de cirio personalizado virgen 13"
-            >
-            <figcaption class="label">Virgen</figcaption>
-          </figure>
-          
-          <figure class="gallery-item" data-tags="realistas">
-            <img
-              src="images/realista11.jpg"
-              alt="Otro ejemplo de cirio personalizado realista11"
-            >
-            <figcaption class="label">Realistas</figcaption>
-          </figure>
-          
-          <figure class="gallery-item" data-tags="otros virgen">
-            <img
-              src="images/otros20.jpg"
-              alt="Otro ejemplo de cirio personalizado otros20"
-            >
-            <figcaption class="label">Otros diseños</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="otros">
-            <img
-              src="images/otros21.jpg"
-              alt="Otro ejemplo de cirio personalizado otros21"
-            >
-            <figcaption class="label">Otros diseños</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="realistas">
-            <img
-              src="images/realista19.jpg"
-              alt="Otro ejemplo de cirio personalizado realista19"
-            >
-            <figcaption class="label">Realistas</figcaption>
-          </figure>
-          
-          <figure class="gallery-item" data-tags="pascuales">
-            <img
-              src="images/pascual%202.jpg"
-              alt="Otro ejemplo de cirio personalizado pascual 2"
-            >
-            <figcaption class="label">Pascuales</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="virgen iconos">
-            <img
-              src="images/virgen%2012.jpg"
-              alt="Otro ejemplo de cirio personalizado virgen 12"
-            >
-            <figcaption class="label">Virgen</figcaption>
-          </figure>
-          
-          <figure class="gallery-item" data-tags="pascuales">
-            <img
-              src="images/pascual%203.jpg"
-              alt="Otro ejemplo de cirio personalizado pascual 3"
-            >
-            <figcaption class="label">Pascuales</figcaption>
-          </figure>
-
-          <figure class="gallery-item" data-tags="virgen iconos">
-            <img
-              src="images/virgen%2016.jpg"
-              alt="Otro ejemplo de cirio personalizado virgen 16"
-            >
-            <figcaption class="label">Virgen</figcaption>
-          </figure>
-          
-        </div>
-
-        <p class="gallery-empty" hidden>No hay cirios en esta categoría todavía.</p>
-
-        <div class="gallery-back">
-          <a class="button secondary" href="index.html">← Volver al inicio</a>
+        <div class="cta__actions">
+          <a class="btn" href="https://wa.me/34644713253?text=Hola%20Teresa%2C%20he%20visto%20la%20galer%C3%ADa%20y%20quer%C3%ADa%20encargar%20un%20cirio." target="_blank" rel="noopener">Escribir a Teresa</a>
+          <a class="btn btn--line" href="index.html#precios">Ver precios</a>
         </div>
       </div>
     </section>
+
   </main>
 
- <footer>
-  <div class="wrap footer-row">
-    <a class="footer-brand" href="#inicio" aria-label="Ir al inicio de Tus Cirios">
-      <img class="footer-logo" src="images/logo blanco.png" alt="Tus Cirios">
-    </a>
-    <div class="footer-credit">
-      <span>Web creada por ECB</span>
-      <a href="https://estebancalvobayarri.github.io/PaginasWeb/personales.html" target="_blank" rel="noopener noreferrer">¿Creamos tu página personal?</a>
+  <footer class="footer">
+    <div class="footer__inner wrap">
+      <img src="assets/simbolo-negro.svg" alt="Tus Cirios" width="60" height="35">
+      <p>Cirios pintados a mano por Teresa Calvo</p>
+      <p class="footer__credit">Web creada por ECB · <a href="https://estebancalvobayarri.github.io/PaginasWeb/personales.html" target="_blank" rel="noopener noreferrer">¿Creamos tu página personal?</a></p>
     </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/34644713253" target="_blank" rel="noopener" aria-label="Escribir a Teresa por WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
+  </a>
+
+  <div class="lightbox" hidden>
+    <button class="lightbox__close" type="button" aria-label="Cerrar">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Anterior">‹</button>
+    <figure class="lightbox__figure">
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Siguiente">›</button>
   </div>
-</footer>
+
+  <a class="wa-float" href="https://wa.me/34644713253" target="_blank" rel="noopener" aria-label="Escribir a Teresa por WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
+  </a>
 
   <script src="script.js"></script>
 </body>

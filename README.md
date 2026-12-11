@@ -1,9 +1,11 @@
 # Web-Cirios
 
-Repositorio del sitio web de Cirios.
+Web de Tus Cirios: cirios pintados a mano por Teresa Calvo.
 
-## Descripción
-Proyecto web en desarrollo.
+- `index.html`: inicio (esencia, colecciones, precios, cómo encargar y contacto).
+- `galeria.html`: galería con filtros por tipo de cirio y visor de imágenes.
+- `styles.css` y `script.js`: estilos y comportamiento compartidos.
+- `assets/`: logotipo y símbolo en SVG.
+- `images/`: fotografías de los cirios.
 
-## Estado
-Inicialización del repositorio.
+El diseño sigue el Manual de identidad visual (versión blanca): fondo blanco, tipografía Jost y la paleta Cera, Lino, Oro viejo y Tinta solo en detalles.
