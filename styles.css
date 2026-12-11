@@ -194,8 +194,9 @@ p { margin: 0; color: var(--humo); }
 .footer { border-top: 1px solid var(--linea); }
 .footer__inner { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; padding-top: 32px; padding-bottom: 32px; }
 .footer__inner p { font-size: 14px; }
-.footer__credit { margin-left: auto !important; }
-.footer__credit a { color: var(--tinta); }
+.footer__credit { margin-left: auto; display: inline-flex; opacity: .85; transition: opacity .2s; }
+.footer__credit:hover { opacity: 1; }
+.footer__credit img { width: 116px; height: 18px; }
 
 /* Botón flotante WhatsApp */
 .wa-float {
@@ -313,5 +314,5 @@ p { margin: 0; color: var(--humo); }
   }
   .ask { padding: 24px; }
   .contact__list div { grid-template-columns: 1fr; gap: 4px; }
-  .footer__credit { margin-left: 0 !important; }
+  .footer__credit { margin-left: 0; }
 }
