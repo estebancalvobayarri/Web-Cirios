@@ -340,5 +340,7 @@ p { margin: 0; color: var(--humo); }
   }
   .ask { padding: 24px; }
   .contact__list div { grid-template-columns: 1fr; gap: 4px; }
-  .footer__credit { margin-left: 0; }
+  .footer__inner { padding-bottom: 104px; }
+  .footer__credit { margin-left: auto; }
+  .footer__credit img { width: 103px; height: 16px; }
 }
