@@ -119,6 +119,32 @@ p { margin: 0; color: var(--humo); }
 .trait { border-top: 2px solid var(--oro); padding-top: 28px; display: grid; gap: 12px; align-content: start; }
 .trait__num { font-size: 13px; font-weight: 500; letter-spacing: .2em; color: var(--oro); }
 
+/* Taller (Teresa pintando) */
+.studio { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(40px, 7vw, 112px); align-items: center; }
+.studio__photo { margin: 0; }
+.studio__frame { position: relative; isolation: isolate; margin-right: 24px; }
+.studio__frame::before {
+  content: ""; position: absolute; inset: 24px -24px -24px 24px; z-index: -1;
+  background: var(--cera); border: 1px solid var(--lino);
+}
+.studio__photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.studio__photo figcaption { margin-top: 44px; font-size: 14px; color: var(--humo); font-style: italic; }
+.studio__body > p:not(.eyebrow) { margin-top: 20px; max-width: 34em; }
+.studio__body h2 { max-width: 13ch; }
+.studio__facts { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.studio__facts li { border-top: 2px solid var(--oro); padding-top: 16px; display: grid; gap: 4px; }
+.studio__facts strong { font-size: 28px; font-weight: 400; }
+.studio__facts span { font-size: 12px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--humo); }
+@media (max-width: 1000px) { .studio { grid-template-columns: 1fr; } .studio__photo { max-width: 520px; } }
+@media (max-width: 760px) {
+  .studio__frame { margin-right: 12px; }
+  .studio__frame::before { inset: 14px -12px -14px 12px; }
+  .studio__photo figcaption { margin-top: 30px; }
+  .studio__facts { gap: 14px; }
+  .studio__facts strong { font-size: 22px; }
+  .studio__facts span { font-size: 11px; letter-spacing: .14em; }
+}
+
 /* Separador llama */
 .flame-divider {
   display: flex; align-items: center; justify-content: center; gap: 20px;

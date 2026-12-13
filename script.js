@@ -100,7 +100,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Aparición suave de las secciones al hacer scroll
-  const items = document.querySelectorAll('.section__head, .trait, .piece, .prices, .order, .contact, .cta');
+  const items = document.querySelectorAll('.section__head, .trait, .studio, .piece, .prices, .order, .contact, .cta');
   if (!('IntersectionObserver' in window)) return;
   items.forEach((el) => el.classList.add('reveal'));
   const observer = new IntersectionObserver((entries) => {
