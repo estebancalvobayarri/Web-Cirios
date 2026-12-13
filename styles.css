@@ -226,10 +226,11 @@ p { margin: 0; color: var(--humo); }
 
 /* Botón flotante WhatsApp */
 .wa-float {
+  display: none;
   position: fixed; right: 20px; bottom: 20px; z-index: 30;
   width: 56px; height: 56px; border-radius: 50%;
   background: var(--tinta); color: var(--blanco);
-  display: grid; place-items: center;
+  place-items: center;
   box-shadow: 0 6px 20px rgba(27, 26, 24, .18);
 }
 
@@ -280,7 +281,15 @@ p { margin: 0; color: var(--humo); }
 @media (max-width: 1000px) { .works { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 760px) {
   .works { grid-template-columns: repeat(2, 1fr); gap: 24px 16px; }
-  .filters { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; gap: 24px; scrollbar-width: none; }
+  .filters {
+    flex-wrap: nowrap; white-space: nowrap; gap: 24px;
+    overflow-x: auto; overflow-y: hidden;
+    overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pan-y; scrollbar-width: none;
+    border-bottom: 0; box-shadow: inset 0 -1px 0 var(--linea);
+    margin-right: calc(-1 * var(--gutter)); padding-right: var(--gutter);
+  }
+  .filter { flex: none; margin-bottom: 0; }
   .filters::-webkit-scrollbar { display: none; }
   .lightbox__nav { position: absolute; bottom: 24px; }
   .lightbox__nav--prev { left: 24px; } .lightbox__nav--next { right: 24px; }
@@ -340,6 +349,7 @@ p { margin: 0; color: var(--humo); }
   }
   .ask { padding: 24px; }
   .contact__list div { grid-template-columns: 1fr; gap: 4px; }
+  .wa-float { display: grid; }
   .footer__inner { padding-bottom: 104px; }
   .footer__credit { margin-left: auto; }
   .footer__credit img { width: 103px; height: 16px; }
